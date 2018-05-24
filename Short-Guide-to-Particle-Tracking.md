@@ -51,10 +51,18 @@ alt="Silica beads"></p>
 
 One thing to be careful of is pixel biasing. Take a look at the two trajectories shown below (one is yellow, one in red) of ~700 nm silica particles. 
 <p align="center">
-<img src=https://48bdd940-a-62cb3a1a-s-sites.googlegroups.com/site/mcgortylab/partcle_tracking_pixelbias_largeview.PNG>
+<img src="https://48bdd940-a-62cb3a1a-s-sites.googlegroups.com/site/mcgortylab/partcle_tracking_pixelbias_largeview.PNG" alt="image of tracks">
 </p>
 Those tracks might look fine. But upon closer inspection...
 <p align="center">
-<img src=https://48bdd940-a-62cb3a1a-s-sites.googlegroups.com/site/mcgortylab/partcle_tracking_pixelbias_zoomin.PNG>
+<img src="https://48bdd940-a-62cb3a1a-s-sites.googlegroups.com/site/mcgortylab/partcle_tracking_pixelbias_zoomin.PNG" alt="image of tracks, zoomed-in">
 </p>
 ... you can see that the found position of the bead seems to jump with steps of one pixel. It seems improbable that the bead is actually making steps that are consistently one pixel. 
+
+A good way to check for pixel biasing is to create a histogram of the fractional part of the found particle coordinates. Ideally, you should see that the fractional part of the coordinates is random and the histogram will appear flat. However, if the histogram is not flat (like the top plot below) then there is a problem. 
+
+<p align="center">
+<img src="http://sites.sandiego.edu/mcgorty/files/2018/05/fractional_part_of_coords_histogram.png" alt="histogram indicating pixel biasing">
+</p>
+
+If pixel biasing is occurring, try to adjust the bandpass filtering or increase the feature size parameter. 
