@@ -3,7 +3,11 @@ The code we're using is based of IDL code developed by [John Crocker](http://cro
 
 ### Loading in the data
 
+We use the `tiff_file` module to read in images saved as tiff stacks. If your data is not saved as a tif or if you'd like to edit the images (crop, subtract background as described below, etc) you probably want to use [Fiji](https://fiji.sc/).
+
 #### Background subtraction
+
+This code will find _bright_ objects against a _dark_ background. If you acquire images of fluorescent beads or molecules, you probably won't have to do any adjustments to the image. However, if you acquire bright-field images of beads, you may see the beads as dark against a light background. If that is the case, you can either invert the images (in Fiji, Edit->Invert) or subtract the images from a background. Subtracting from a background will both invert _and_ removed fixed pattern noise. The easiest way to generate a background image is to take the median of the movie you've acquired (in Fiji, Image->Stacks->Z Project... and select Median as the projection type). Then subtract your images from that background (in Fiji, Process->Image Calculator, select the two images to use and Subtract as the operation, and make sure to check 32-bit result (later save as 16-bit)). 
 
 ### Identifying features
 
