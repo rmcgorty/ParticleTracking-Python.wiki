@@ -44,7 +44,7 @@ It is a good idea to understand how this particle tracking algorithm works _befo
 
 ![test](http://sites.sandiego.edu/mcgorty/files/2018/05/silicabeads.gif)
 
-![](http://sites.sandiego.edu/mcgorty/files/2018/05/silicabeads.gif)
+![](https://www.reactiongifs.us/wp-content/uploads/2013/10/nuh_uh_conan_obrien.gif)
 
 ### Pixel biasing
 
