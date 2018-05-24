@@ -7,7 +7,7 @@ The code we're using is based of IDL code developed by [John Crocker](http://cro
 
 ### Identifying features
 
-Features within the image (e.g., images of beads) are identified and discarded or not based on a set of attributes. Those features are:
+Features within the image (e.g., images of beads) are identified and discarded or not based on a set of attributes. The first attribute to consider is:
 * masscut - first threshold for the integrated intensity of features
 
 If features are found with an intensity greater than this they are further weeded through the parameters:
