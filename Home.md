@@ -40,7 +40,9 @@ The data that `trackmem` returns can now be used to do science (like calculating
 
 ### Data quality
 
-It is a good idea to understand how this particle tracking algorithm works _before_ you start collecting data. This way, you can 
+It is a good idea to understand how this particle tracking algorithm works _before_ you start collecting data. This way, you can optimize things like frame rate, magnification, movie duration, etc. 
+
+![test](https://drive.google.com/file/d/11plm5oFg96VKQRietFmODb6-PC0GBojJ/view?usp=sharing)
 
 ### Pixel biasing
 
