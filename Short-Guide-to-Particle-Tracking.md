@@ -42,7 +42,9 @@ The data that `trackmem` returns can now be used to do science (like calculating
 
 It is a good idea to understand how this particle tracking algorithm works _before_ you start collecting data. This way, you can optimize things like frame rate, magnification, movie duration, etc. 
 
-![test](http://sites.sandiego.edu/mcgorty/files/2018/05/silicabeads-1.gif)
+If the quality of the movie you take is unavoidably bad in some ways, you may be able to adjust the image. For instance if there is a non-uniform intensity or if dirt/smudges are present in the image, you can subtract a background as described above. For instance, in the movie below you see the original data on the left which has some non-uniform background plus some beads which are stuck to the glass and don't move. By generating a background from the median of all images, we can remove the non-uniform background.
+
+<p align="center">![gif_of_silica](http://sites.sandiego.edu/mcgorty/files/2018/05/silicabeads-1.gif)</p>
 
 
 ### Pixel biasing
