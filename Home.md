@@ -44,6 +44,8 @@ It is a good idea to understand how this particle tracking algorithm works _befo
 
 ![test](http://sites.sandiego.edu/mcgorty/files/2018/05/silicabeads.gif)
 
+![](http://sites.sandiego.edu/mcgorty/files/2018/05/silicabeads.gif)
+
 ### Pixel biasing
 
 One thing to be careful of is pixel biasing. Take a look at the two trajectories shown below (one is yellow, one in red) of ~700 nm silica particles. 
