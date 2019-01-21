@@ -51,7 +51,7 @@ alt="Silica beads"></p>
 
 One thing to be careful of is pixel biasing. Take a look at the two trajectories shown below (one is yellow, one in red) of ~700 nm silica particles. 
 <p align="center">
-<img src="https://48bdd940-a-62cb3a1a-s-sites.googlegroups.com/site/mcgortylab/partcle_tracking_pixelbias_largeview.PNG" alt="image of tracks">
+<img src="https://www.dropbox.com/s/3p2hobaej8e9uit/partcle_tracking_pixelbias_largeview.PNG" alt="image of tracks">
 </p>
 Those tracks might look fine. But upon closer inspection...
 <p align="center">
