@@ -55,7 +55,7 @@ One thing to be careful of is pixel biasing. Take a look at the two trajectories
 </p>
 Those tracks might look fine. But upon closer inspection...
 <p align="center">
-<img src="https://48bdd940-a-62cb3a1a-s-sites.googlegroups.com/site/mcgortylab/partcle_tracking_pixelbias_zoomin.PNG" alt="image of tracks, zoomed-in">
+<img src="http://sites.sandiego.edu/mcgorty/files/2019/01/partcle_tracking_pixelbias_zoomin.png" alt="image of tracks, zoomed-in">
 </p>
 ... you can see that the found position of the bead seems to jump with steps of one pixel. It seems improbable that the bead is actually making steps that are consistently one pixel. 
 
